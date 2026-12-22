@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="Ryzen Gasendra, Bot Automation Developer">
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .t{opacity:0;animation:show 9s infinite}
+    .b{animation-delay:3s}.c{animation-delay:6s}
+    @keyframes show{0%{opacity:0;transform:translateY(8px)}5%,30%{opacity:1;transform:translateY(0)}35%,100%{opacity:0;transform:translateY(-8px)}}
+    .eye{animation:blink 3s infinite;transform-origin:center;transform-box:fill-box}
+    @keyframes blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+    .bot{animation:float 3s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-8px)}}
+  </style>
+  <rect width="800" height="200" rx="14" fill="#0d1117"/>
+  <g class="bot">
+    <path d="M100 62V46" stroke="#58a6ff" stroke-width="4"/><circle cx="100" cy="43" r="6" fill="#3fb950"/>
+    <rect x="58" y="62" width="84" height="70" rx="16" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+    <circle class="eye" cx="82" cy="90" r="8" fill="#58a6ff"/><circle class="eye" cx="118" cy="90" r="8" fill="#58a6ff"/>
+    <path d="M82 113H118" stroke="#8b949e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="190" y="88" font-size="34" font-weight="700" fill="#e6edf3">Ryzen Gasendra</text>
+  <text class="t" x="190" y="132" font-size="22" fill="#58a6ff">&gt; Bot Automation Developer</text>
+  <text class="t b" x="190" y="132" font-size="22" fill="#3fb950">&gt; Automating repetitive tasks</text>
+  <text class="t c" x="190" y="132" font-size="22" fill="#d2a8ff">&gt; Build. Run. Improve.</text>
+</svg>
